@@ -20,13 +20,8 @@ With over **25 years of experience** in building and leading scalable machine le
 
 ---
 
-### 📈 GitHub Stats
-![Ronen's GitHub stats](https://github-readme-stats.vercel.app/api?username=RonenBenHadorPRO&show_icons=true&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RonenBenHadorPRO&layout=compact&theme=transparent)
-
 ### 📫 Connect with me
-- **LinkedIn:** [linkedin.com/in/ronen-ben-hador](https://www.linkedin.com/in/ronen-ben-hador/) (Placeholder)
-- **Website/Blog:** [ronenbh.ai](https://ronenbh.ai) (Placeholder)
+- **LinkedIn:** [ronen-ben-hador](https://www.linkedin.com/in/ronen-ben-hador-507b7323/)
 
 ---
 *"Engineering intelligence into every layer of the stack."*
